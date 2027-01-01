@@ -1,0 +1,7 @@
+.venv/
+.vscode/
+__pycache__/
+.pytest_cache/
+*.sqlite3*
+*.py[cod]
+.streamlit/secrets.toml
